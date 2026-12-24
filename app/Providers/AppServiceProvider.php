@@ -15,6 +15,7 @@ use App\Policies\AuditLogPolicy;
 use Illuminate\Support\Facades\Gate;
 use App\Models\StudentAttedance;
 use App\Policies\StudentAttendancePolicy;
+use Illuminate\Support\Facades\URL;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -37,8 +38,12 @@ class AppServiceProvider extends ServiceProvider
         Applicant::observe(AuditLogObserver::class);
         InventoryItem::observe(AuditLogObserver::class);
         User::observe(AuditLogObserver::class);
-        
+
         Gate::policy(AuditLog::class, AuditLogPolicy::class);
         Gate::policy(StudentAttedance::class, StudentAttendancePolicy::class);
+
+        if (app()->environment('production')) {
+        URL::forceScheme('https');
+    }
     }
 }
