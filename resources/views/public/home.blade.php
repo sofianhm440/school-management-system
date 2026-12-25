@@ -5,7 +5,7 @@
 @section('content')
 
     {{-- HERO SECTION --}}
-    <section class="hero reveal" style="background-image: url('{{  asset('images/hero-sekolah.jpg')  }}')">
+    <section class="hero reveal">
 
         <div class="hero-container">
 

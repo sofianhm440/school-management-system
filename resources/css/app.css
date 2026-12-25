@@ -136,6 +136,7 @@ body {
     isolation: isolate;
     min-height: 750px;
     padding: 140px 6% 90px;
+    background-image: url('/images/hero-sekolah.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1797,7 +1798,7 @@ body {
         min-height: 680px;
         padding: 105px 6% 35px;
 
-        background-image: url("http://localhost:8000/images/hero-mobile.png") !important;
+        background-image: url('/images/hero-mobile.png');
         background-size: cover;
         background-position: 72% top !important;
         background-repeat: no-repeat;
@@ -5385,7 +5386,7 @@ body {
     background:
         linear-gradient(rgba(23, 47, 85, 0.82),
             rgba(23, 47, 85, 0.88)),
-        url("http://localhost:8000/images/grid-photo.jpeg");
+        url("/images/grid-photo.jpeg");
 }
 
 .news-hero-container {
